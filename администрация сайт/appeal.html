@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обращения - Администрация Сакмарского района</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <div class="logo">
+                     <div class="logo-icon"><img src="img/Gerb (2) (2).png" alt=""></div>
+                    <div class="logo-text">
+                        <h3>Администрация</h3>
+                        <span>Сакмарского района</span>
+                    </div>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="news.html" class="nav-link">Новости</a></li>
+                <li><a href="about.html" class="nav-link">О районе</a></li>
+                <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                <li><a href="appeal.html" class="nav-link active">Обращения</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Главная</a>
+                <span class="breadcrumb-separator">→</span>
+                <span class="breadcrumb-current">Обращения</span>
+            </div>
+            <h1 class="page-title">Обращения граждан</h1>
+            <p class="page-subtitle">Подайте обращение или отследите статус существующего</p>
+        </div>
+    </section>
+
+    <!-- Appeal Options -->
+    <section class="appeal-options">
+        <div class="container">
+            <div class="options-grid">
+                <div class="option-card active" data-option="new">
+                    <div class="option-icon">📝</div>
+                    <h3>Новое обращение</h3>
+                    <p>Подать новое обращение в администрацию</p>
+                </div>
+                <div class="option-card" data-option="track">
+                    <div class="option-icon">🔍</div>
+                    <h3>Отследить обращение</h3>
+                    <p>Проверить статус поданного обращения</p>
+                </div>
+                <div class="option-card" data-option="faq">
+                    <div class="option-icon">❓</div>
+                    <h3>Частые вопросы</h3>
+                    <p>Ответы на популярные вопросы</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Appeal Form -->
+    <section class="appeal-form-section" id="newAppealSection">
+        <div class="container">
+            <div class="appeal-content">
+                <div class="appeal-info">
+                    <h2>Подача обращения</h2>
+                    <div class="info-steps">
+                        <div class="step-item">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Заполните форму</h4>
+                                <p>Укажите все необходимые данные и подробно опишите суть обращения</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Получите номер</h4>
+                                <p>После отправки вы получите уникальный номер для отслеживания</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Ожидайте ответ</h4>
+                                <p>Ответ будет направлен в течение 30 дней на указанный email</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="info-note">
+                        <div class="note-icon">⚠️</div>
+                        <div class="note-content">
+                            <h4>Важная информация</h4>
+                            <ul>
+                                <li>Все поля обязательны для заполнения</li>
+                                <li>Анонимные обращения не рассматриваются</li>
+                                <li>Срок рассмотрения - до 30 дней</li>
+                                <li>Ответ направляется на указанный email</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="appeal-form-container">
+                    <form class="appeal-form" id="appealForm">
+                        <div class="form-section">
+                            <h3>Личные данные</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="lastName">Фамилия</label>
+                                    <input type="text" id="lastName" name="lastName" required>
+                                    <span class="form-error"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="firstName">Имя</label>
+                                    <input type="text" id="firstName" name="firstName" required>
+                                    <span class="form-error"></span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="middleName">Отчество</label>
+                                <input type="text" id="middleName" name="middleName">
+                                <span class="form-error"></span>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required>
+                                    <span class="form-error"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Телефон</label>
+                                    <input type="tel" id="phone" name="phone" required>
+                                    <span class="form-error"></span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Адрес проживания</label>
+                                <input type="text" id="address" name="address" required placeholder="Населенный пункт, улица, дом">
+                                <span class="form-error"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Обращение</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="category">Категория обращения</label>
+                                    <select id="category" name="category" required>
+                                        <option value="">Выберите категорию</option>
+                                        <option value="complaint">Жалоба</option>
+                                        <option value="suggestion">Предложение</option>
+                                        <option value="question">Вопрос</option>
+                                        <option value="request">Заявление</option>
+                                        <option value="gratitude">Благодарность</option>
+                                    </select>
+                                    <span class="form-error"></span>
+                                </div>
+                                <div class="form-group">
+                                    <label for="department">Ответственный отдел</label>
+                                    <select id="department" name="department" required>
+                                        <option value="">Выберите отдел</option>
+                                        <option value="general">Общие вопросы</option>
+                                        <option value="housing">ЖКХ</option>
+                                        <option value="social">Социальная защита</option>
+                                        <option value="education">Образование</option>
+                                        <option value="agriculture">Сельское хозяйство</option>
+                                        <option value="finance">Финансы</option>
+                                        <option value="culture">Культура</option>
+                                    </select>
+                                    <span class="form-error"></span>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Тема обращения</label>
+                                <input type="text" id="subject" name="subject" required placeholder="Кратко сформулируйте тему">
+                                <span class="form-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Текст обращения</label>
+                                <textarea id="message" name="message" rows="8" required placeholder="Подробно опишите суть вашего обращения, укажите все важные детали..."></textarea>
+                                <div class="textarea-counter">
+                                    <span id="messageCounter">0</span> / 2000 символов
+                                </div>
+                                <span class="form-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="attachments">Прикрепить файлы (необязательно)</label>
+                                <div class="file-upload-area" id="fileUploadArea">
+                                    <div class="upload-icon">📎</div>
+                                    <p>Перетащите файлы сюда или нажмите для выбора</p>
+                                    <p class="upload-note">Максимум 5 файлов, до 10 МБ каждый</p>
+                                    <input type="file" id="attachments" name="attachments" multiple accept=".pdf,.doc,.docx,.jpg,.jpeg,.png">
+                                </div>
+                                <div class="uploaded-files" id="uploadedFiles"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Способ получения ответа</h3>
+                            <div class="response-options">
+                                <div class="response-option">
+                                    <input type="radio" id="responseEmail" name="responseMethod" value="email" checked>
+                                    <label for="responseEmail">
+                                        <div class="option-icon">📧</div>
+                                        <div class="option-text">
+                                            <strong>По электронной почте</strong>
+                                            <span>Быстро и удобно</span>
+                                        </div>
+                                    </label>
+                                </div>
+                                <div class="response-option">
+                                    <input type="radio" id="responseMail" name="responseMethod" value="mail">
+                                    <label for="responseMail">
+                                        <div class="option-icon">📮</div>
+                                        <div class="option-text">
+                                            <strong>Почтовым отправлением</strong>
+                                            <span>Официальный документ</span>
+                                        </div>
+                                    </label>
+                                </div>
+                                <div class="response-option">
+                                    <input type="radio" id="responsePersonal" name="responseMethod" value="personal">
+                                    <label for="responsePersonal">
+                                        <div class="option-icon">👤</div>
+                                        <div class="option-text">
+                                            <strong>Личный прием</strong>
+                                            <span>Встреча с должностным лицом</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="agreement" name="agreement" required>
+                                <label for="agreement">
+                                    Я согласен с <a href="#" target="_blank">обработкой персональных данных</a> 
+                                    и <a href="#" target="_blank">условиями подачи обращений</a>
+                                </label>
+                                <span class="form-error"></span>
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="notifications" name="notifications">
+                                <label for="notifications">
+                                    Получать уведомления о статусе обращения на email
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline" id="saveDraftBtn">Сохранить черновик</button>
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <span class="btn-text">Отправить обращение</span>
+                                <div class="btn-loader"></div>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Track Appeal Section -->
+    <section class="track-appeal-section hidden" id="trackAppealSection">
+        <div class="container">
+            <div class="track-content">
+                <div class="track-form">
+                    <h2>Отследить обращение</h2>
+                    <p>Введите номер обращения для проверки статуса</p>
+                    <form class="tracking-form" id="trackingForm">
+                        <div class="form-group">
+                            <label for="appealNumber">Номер обращения</label>
+                            <input type="text" id="appealNumber" name="appealNumber" placeholder="Например: APP-2025-001234" required>
+                            <span class="form-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Проверить статус</button>
+                    </form>
+                </div>
+                <div class="track-result" id="trackResult">
+                    <!-- Results will be displayed here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section hidden" id="faqSection">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Частые вопросы</h2>
+                <p class="section-subtitle">Ответы на популярные вопросы граждан</p>
+            </div>
+            <div class="faq-categories">
+                <button class="faq-category-btn active" data-category="all">Все вопросы</button>
+                <button class="faq-category-btn" data-category="general">Общие</button>
+                <button class="faq-category-btn" data-category="housing">ЖКХ</button>
+                <button class="faq-category-btn" data-category="social">Социальные</button>
+                <button class="faq-category-btn" data-category="documents">Документы</button>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item" data-category="general">
+                    <div class="faq-question">
+                        <h4>Как подать обращение в администрацию?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Обращение можно подать несколькими способами:</p>
+                        <ul>
+                            <li>Через форму на сайте (раздел "Обращения")</li>
+                            <li>Лично в приемной администрации</li>
+                            <li>По почте на адрес: с. Сакмара, ул. Советская, 45</li>
+                            <li>По электронной почте: info@sakm-adm.ru</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="general">
+                    <div class="faq-question">
+                        <h4>Какой срок рассмотрения обращений?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Согласно Федеральному закону №59-ФЗ "О порядке рассмотрения обращений граждан РФ":</p>
+                        <ul>
+                            <li>Обычные обращения - до 30 дней</li>
+                            <li>Обращения, требующие дополнительного изучения - до 60 дней</li>
+                            <li>Срочные обращения - в течение 3 рабочих дней</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="housing">
+                    <div class="faq-question">
+                        <h4>Куда обращаться по вопросам ЖКХ?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>По вопросам жилищно-коммунального хозяйства обращайтесь:</p>
+                        <ul>
+                            <li>Отдел ЖКХ администрации: +7 (35130) 2-14-89</li>
+                            <li>Email: housing@sakm-adm.ru</li>
+                            <li>Кабинет 108, часы приема: Пн-Пт 9:00-17:00</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="social">
+                    <div class="faq-question">
+                        <h4>Как получить социальную поддержку?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Для получения социальной поддержки:</p>
+                        <ul>
+                            <li>Обратитесь в отдел социальной защиты</li>
+                            <li>Телефон: +7 (35130) 2-14-92</li>
+                            <li>Подготовьте необходимые документы</li>
+                            <li>Подайте заявление установленного образца</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="documents">
+                    <div class="faq-question">
+                        <h4>Какие документы нужны для получения справок?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Для получения справок обычно требуются:</p>
+                        <ul>
+                            <li>Паспорт гражданина РФ</li>
+                            <li>Заявление установленного образца</li>
+                            <li>Документы, подтверждающие право на получение справки</li>
+                            <li>Квитанция об оплате госпошлины (если требуется)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item" data-category="general">
+                    <div class="faq-question">
+                        <h4>Можно ли подать анонимное обращение?</h4>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Анонимные обращения не рассматриваются в соответствии с действующим законодательством. Для рассмотрения обращения необходимо указать:</p>
+                        <ul>
+                            <li>Фамилию, имя, отчество</li>
+                            <li>Адрес проживания</li>
+                            <li>Контактные данные</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="appeal-statistics">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Статистика обращений</h2>
+                <p class="section-subtitle">Данные за текущий год</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="1247">0</h3>
+                        <p class="stat-label">Всего обращений</p>
+                        <div class="stat-trend positive">
+                            <span class="trend-icon">↗</span>
+                            <span class="trend-text">+12% к прошлому году</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="1189">0</h3>
+                        <p class="stat-label">Рассмотрено</p>
+                        <div class="stat-percentage">95.3%</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">⏱️</div>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-target="18">0</h3>
+                        <p class="stat-label">Средний срок (дней)</p>
+                        <div class="stat-trend positive">
+                            <span class="trend-icon">↘</span>
+                            <span class="trend-text">-3 дня к прошлому году</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">🏛️</div>
+                        <div class="logo-text">
+                            <h4>Администрация Сакмарского района</h4>
+                            <span>Официальный сайт</span>
+                        </div>
+                    </div>
+                    <p>Работаем для развития района и благополучия каждого жителя</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" data-platform="telegram">📱</a>
+                        <a href="#" class="social-link" data-platform="vk">🔵</a>
+                        <a href="#" class="social-link" data-platform="ok">🟠</a>
+                        <a href="#" class="social-link" data-platform="youtube">📺</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="news.html">Новости</a></li>
+                        <li><a href="about.html">О районе</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><a href="appeal.html">Обращения</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Услуги</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Госуслуги</a></li>
+                        <li><a href="#">Документооборот</a></li>
+                        <li><a href="#">Налоги и сборы</a></li>
+                        <li><a href="#">Социальная поддержка</a></li>
+                        <li><a href="#">Лицензирование</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>с. Сакмара, ул. Советская, 45</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span>+7 (35130) 2-14-56</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <span>info@sakm-adm.ru</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 Администрация Сакмарского района. Все права защищены.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Политика конфиденциальности</a>
+                        <a href="#">Карта сайта</a>
+                        <a href="#">Версия для слабовидящих</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Обращение отправлено!</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="success-icon">✅</div>
+                <p>Ваше обращение успешно отправлено и зарегистрировано в системе.</p>
+                <div class="appeal-number">
+                    <strong>Номер обращения: <span id="generatedNumber">APP-2025-001234</span></strong>
+                </div>
+                <p>Сохраните этот номер для отслеживания статуса обращения. Ответ будет направлен на указанный email в течение 30 дней.</p>
+                <div class="modal-actions">
+                    <button class="btn btn-primary" onclick="copyAppealNumber()">Скопировать номер</button>
+                    <button class="btn btn-outline" onclick="hideSuccessModal()">Закрыть</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Action Button -->
+    <div class="fab-container">
+        <button class="fab-main" id="fabMain">
+            <span class="fab-icon">💬</span>
+        </button>
+        <div class="fab-menu">
+            <a href="appeal.html" class="fab-item" data-tooltip="Подать обращение">
+                <span class="fab-icon">📝</span>
+            </a>
+            <a href="contacts.html" class="fab-item" data-tooltip="Контакты">
+                <span class="fab-icon">📞</span>
+            </a>
+            <a href="#" class="fab-item" data-tooltip="Онлайн-чат">
+                <span class="fab-icon">💬</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

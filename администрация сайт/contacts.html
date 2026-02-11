@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - Администрация Сакмарского района</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <div class="logo"> <div class="logo-icon"><img src="img/Gerb (2) (2).png" alt=""></div>
+                    <div class="logo-text">
+                        <h3>Администрация</h3>
+                        <span>Сакмарского района</span>
+                    </div>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="news.html" class="nav-link">Новости</a></li>
+                <li><a href="about.html" class="nav-link">О районе</a></li>
+                <li><a href="contacts.html" class="nav-link active">Контакты</a></li>
+                <li><a href="appeal.html" class="nav-link">Обращения</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Главная</a>
+                <span class="breadcrumb-separator">→</span>
+                <span class="breadcrumb-current">Контакты</span>
+            </div>
+            <h1 class="page-title">Контактная информация</h1>
+            <p class="page-subtitle">Как связаться с администрацией района</p>
+        </div>
+    </section>
+
+    <!-- Main Contacts -->
+    <section class="main-contacts">
+        <div class="container">
+           
+                <div class="contact-main-card">
+                    <div class="contact-header">
+                        <div class="contact-icon">🏛️</div>
+                        <div class="contact-title">
+                            <h3>Администрация Сакмарского района</h3>
+                            <p>Главное здание</p>
+                        </div>
+                    </div>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <span class="detail-icon"><img src="img/icons8-address-50 (1).png" alt=""></span>
+                            <div class="detail-content">
+                                <strong>Адрес:</strong>
+                                <p>460510, Оренбургская область, с. Сакмара, ул. Советская, 45</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="detail-icon"><img src="img/icons8-phone-20.png" alt=""></span>
+                            <div class="detail-content">
+                                <strong>Телефоны:</strong>
+                                <p>Приёмная: <a href="tel:+73513021456">+7 (35130) 2-14-56</a></p>
+                                <p>Факс: <a href="tel:+73513021578">+7 (35130) 2-15-78</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="detail-icon"><img src="img/icons8-at-sign-20.png" alt=""></span>
+                            <div class="detail-content">
+                                <strong>Email:</strong>
+                                <p><a href="mailto:info@sakm-adm.ru">info@sakm-adm.ru</a></p>
+                                <p><a href="mailto:reception@sakm-adm.ru">reception@sakm-adm.ru</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="detail-icon"><img src="img/icons8-clock-20.png" alt=""></span>
+                            <div class="detail-content">
+                                <strong>Режим работы:</strong>
+                                <p>Понедельник - Пятница: 8:00 - 17:00</p>
+                                <p>Обеденный перерыв: 12:00 - 13:00</p>
+                                <p>Суббота, Воскресенье: выходной</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-actions">
+                        <button class="btn btn-primary" onclick="showDirections()">Построить маршрут</button>
+                        <button class="btn btn-outline" onclick="copyAddress()">Скопировать адрес</button>
+                    </div>
+                </div>
+               
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments -->
+    <section class="departments">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Отделы и службы</h2>
+                <p class="section-subtitle">Контакты структурных подразделений администрации</p>
+            </div>
+            <div class="departments-grid">
+                <div class="department-card">
+                    <div class="department-header">
+                 
+                        <h3>Приёмная главы</h3>
+                    </div>
+                    <div class="department-info">
+                        <div class="info-item">
+                            <span class="info-label">Телефон:</span>
+                            <span class="info-value"><a href="tel:+73513021456">+7 (35130) 2-14-56</a></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value"><a href="mailto:head@sakm-adm.ru">head@sakm-adm.ru</a></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Кабинет:</span>
+                            <span class="info-value">201</span>
+                        </div>
+                    </div>
+                    <div class="department-schedule">
+                        <h4>Приём граждан:</h4>
+                        <p>Вторник, Четверг: 14:00 - 17:00</p>
+                        <button class="schedule-btn">Записаться на приём</button>
+                    </div>
+                </div>
+
+                <div class="department-card">
+                    <div class="department-header">
+                    
+                        <h3>Финансовый отдел</h3>
+                    </div>
+                    <div class="department-info">
+                        <div class="info-item">
+                            <span class="info-label">Телефон:</span>
+                            <span class="info-value"><a href="tel:+73513021467">+7 (35130) 2-14-67</a></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value"><a href="mailto:finance@sakm-adm.ru">finance@sakm-adm.ru</a></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Кабинет:</span>
+                            <span class="info-value">105</span>
+                        </div>
+                    </div>
+                    <div class="department-services">
+                        <h4>Услуги:</h4>
+                        <ul>
+                            <li>Бюджетное планирование</li>
+                            <li>Финансовая отчётность</li>
+                            <li>Муниципальные закупки</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="department-card">
+                    <div class="department-header">
+               
+                        <h3>Отдел ЖКХ</h3>
+                    </div>
+                    <div class="department-info">
+                        <div class="info-item">
+                            <span class="info-label">Телефон:</span>
+                            <span class="info-value"><a href="tel:+73513021489">+7 (35130) 2-14-89</a></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value"><a href="mailto:housing@sakm-adm.ru">housing@sakm-adm.ru</a></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Кабинет:</span>
+                            <span class="info-value">108</span>
+                        </div>
+                    </div>
+                    <div class="department-services">
+                        <h4>Услуги:</h4>
+                        <ul>
+                            <li>Вопросы ЖКХ</li>
+                            <li>Благоустройство</li>
+                            <li>Коммунальные услуги</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="department-card">
+                    <div class="department-header">
+                    
+                        <h3>Отдел социальной защиты</h3>
+                    </div>
+                    <div class="department-info">
+                        <div class="info-item">
+                            <span class="info-label">Телефон:</span>
+                            <span class="info-value"><a href="tel:+73513021492">+7 (35130) 2-14-92</a></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value"><a href="mailto:social@sakm-adm.ru">social@sakm-adm.ru</a></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Кабинет:</span>
+                            <span class="info-value">112</span>
+                        </div>
+                    </div>
+                    <div class="department-services">
+                        <h4>Услуги:</h4>
+                        <ul>
+                            <li>Социальные выплаты</li>
+                            <li>Льготы и субсидии</li>
+                            <li>Поддержка семей</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Contacts -->
+    <section class="emergency-contacts">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Экстренные службы</h2>
+                <p class="section-subtitle">Контакты служб экстренного реагирования</p>
+            </div>
+            <div class="emergency-grid">
+                <div class="emergency-card urgent">
+                    <div class="emergency-icon"><img src="img/icons8-police-car-light-48.png" alt=""></div>
+                    <h3>Единая служба спасения</h3>
+                    <div class="emergency-number">
+                        <a href="tel:112">112</a>
+                    </div>
+                    <p>Круглосуточно, бесплатно с любого телефона</p>
+                </div>
+                <div class="emergency-card">
+                    <div class="emergency-icon"><img src="img/icons8-fire-truck-48.png" alt=""></div>
+                    <h3>Пожарная служба</h3>
+                    <div class="emergency-number">
+                        <a href="tel:101">101</a>
+                    </div>
+                    <p>Пожары и чрезвычайные ситуации</p>
+                </div>
+                <div class="emergency-card">
+                    <div class="emergency-icon"><img src="img/icons8-police-48.png" alt=""></div>
+                    <h3>Полиция</h3>
+                    <div class="emergency-number">
+                        <a href="tel:102">102</a>
+                    </div>
+                    <p>Правонарушения и преступления</p>
+                </div>
+                <div class="emergency-card">
+                    <div class="emergency-icon"><img src="img/icons8-ambulance-48.png" alt=""></div>
+                    <h3>Скорая помощь</h3>
+                    <div class="emergency-number">
+                        <a href="tel:103">103</a>
+                    </div>
+                    <p>Медицинская помощь</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Public Reception -->
+    <section class="public-reception">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Приём граждан</h2>
+                <p class="section-subtitle">График личного приёма руководства</p>
+            </div>
+            <div class="reception-schedule">
+                <div class="schedule-card">
+                    <div class="schedule-header">
+                    
+                        <div class="official-info">
+                            <h3>Иванов Александр Петрович</h3>
+                            <p>Глава администрации</p>
+                        </div>
+                    </div>
+                    <div class="schedule-details">
+                        <div class="schedule-item">
+                            <span class="schedule-day">Вторник</span>
+                            <span class="schedule-time">14:00 - 17:00</span>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="schedule-day">Четверг</span>
+                            <span class="schedule-time">14:00 - 17:00</span>
+                        </div>
+                        <div class="schedule-note">
+                            <p>Предварительная запись обязательна</p>
+                            <p>Кабинет 201, тел: +7 (35130) 2-14-56</p>
+                        </div>
+                 
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+  
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">🏛️</div>
+                        <div class="logo-text">
+                            <h4>Администрация Сакмарского района</h4>
+                            <span>Официальный сайт</span>
+                        </div>
+                    </div>
+                    <p>Работаем для развития района и благополучия каждого жителя</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" data-platform="telegram">📱</a>
+                        <a href="#" class="social-link" data-platform="vk">🔵</a>
+                        <a href="#" class="social-link" data-platform="ok">🟠</a>
+                        <a href="#" class="social-link" data-platform="youtube">📺</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="news.html">Новости</a></li>
+                        <li><a href="about.html">О районе</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><a href="appeal.html">Обращения</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Услуги</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Госуслуги</a></li>
+                        <li><a href="#">Документооборот</a></li>
+                        <li><a href="#">Налоги и сборы</a></li>
+                        <li><a href="#">Социальная поддержка</a></li>
+                        <li><a href="#">Лицензирование</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>с. Сакмара, ул. Советская, 45</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span>+7 (35130) 2-14-56</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <span>info@sakm-adm.ru</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 Администрация Сакмарского района. Все права защищены.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Политика конфиденциальности</a>
+                        <a href="#">Карта сайта</a>
+                        <a href="#">Версия для слабовидящих</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-container">
+        <button class="fab-main" id="fabMain">
+            <span class="fab-icon">💬</span>
+        </button>
+        <div class="fab-menu">
+            <a href="appeal.html" class="fab-item" data-tooltip="Подать обращение">
+                <span class="fab-icon">📝</span>
+            </a>
+            <a href="contacts.html" class="fab-item" data-tooltip="Контакты">
+                <span class="fab-icon">📞</span>
+            </a>
+            <a href="#" class="fab-item" data-tooltip="Онлайн-чат">
+                <span class="fab-icon">💬</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

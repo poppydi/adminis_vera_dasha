@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости - Администрация Сакмарского района</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <div class="logo">
+                     <div class="logo-icon"><img src="img/Gerb (2) (2).png" alt=""></div>
+                    <div class="logo-text">
+                        <h3>Администрация</h3>
+                        <span>Сакмарского района</span>
+                    </div>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="news.html" class="nav-link active">Новости</a></li>
+                <li><a href="about.html" class="nav-link">О районе</a></li>
+                <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                <li><a href="appeal.html" class="nav-link">Обращения</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Главная</a>
+                <span class="breadcrumb-separator">→</span>
+                <span class="breadcrumb-current">Новости</span>
+            </div>
+            <h1 class="page-title">Новости района</h1>
+            <p class="page-subtitle">Актуальные события и важные объявления</p>
+        </div>
+    </section>
+
+    <!-- News Filters -->
+    <section class="news-filters">
+        <div class="container">
+            <div class="filters-header">
+                <h3>Фильтры</h3>
+                <button class="filters-reset" id="resetFilters">Сбросить все</button>
+            </div>
+            <div class="filters-content">
+                <div class="filter-group">
+                    <label>Категория:</label>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-category="all">Все</button>
+                        <button class="filter-btn" data-category="important">Важное</button>
+                        <button class="filter-btn" data-category="economy">Экономика</button>
+                        <button class="filter-btn" data-category="infrastructure">Инфраструктура</button>
+                        <button class="filter-btn" data-category="education">Образование</button>
+                        <button class="filter-btn" data-category="culture">Культура</button>
+                        <button class="filter-btn" data-category="sport">Спорт</button>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label>Период:</label>
+                    <select class="filter-select" id="periodFilter">
+                        <option value="all">Все время</option>
+                        <option value="week">За неделю</option>
+                        <option value="month">За месяц</option>
+                        <option value="quarter">За квартал</option>
+                        <option value="year">За год</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Поиск:</label>
+                    <div class="search-box">
+                        <input type="text" id="searchInput" placeholder="Поиск по новостям...">
+                        <button class="search-btn">🔍</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured News -->
+    <section class="featured-news">
+        <div class="container">
+            <h2 class="section-title">Главные новости</h2>
+            <div class="featured-slider">
+                <div class="featured-slide active">
+                    <div class="slide-image" style="background-image: url('https://images.pexels.com/photos/1105766/pexels-photo-1105766.jpeg')"></div>
+                    <div class="slide-content">
+                        <div class="slide-category">Важное</div>
+                        <h3 class="slide-title">Открытие нового культурного центра</h3>
+                        <p class="slide-excerpt">В центре села Сакмара состоялось торжественное открытие современного культурного центра с концертным залом на 500 мест и выставочными площадями.</p>
+                        <div class="slide-meta">
+                            <span class="slide-date">15 января 2025</span>
+                            <span class="slide-views">👁 1,234</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="featured-slide">
+                    <div class="slide-image" style="background-image: url('https://images.pexels.com/photos/416978/pexels-photo-416978.jpeg')"></div>
+                    <div class="slide-content">
+                        <div class="slide-category">Экономика</div>
+                        <h3 class="slide-title">Инвестиционные проекты на 2025 год</h3>
+                        <p class="slide-excerpt">Администрация района представила план инвестиционных проектов на сумму более 2 миллиардов рублей, направленных на развитие инфраструктуры.</p>
+                        <div class="slide-meta">
+                            <span class="slide-date">13 января 2025</span>
+                            <span class="slide-views">👁 2,156</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev">‹</button>
+                    <div class="slider-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="slider-btn next">›</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Grid -->
+    <section class="news-grid-section">
+        <div class="container">
+            <div class="news-grid-header">
+                <h2 class="section-title">Все новости</h2>
+                <div class="view-toggle">
+                    <button class="view-btn active" data-view="grid">⊞</button>
+                    <button class="view-btn" data-view="list">☰</button>
+                </div>
+            </div>
+            <div class="news-grid" id="newsGrid">
+                <!-- News items will be dynamically loaded here -->
+                <article class="news-card" data-category="important">
+                    <div class="news-image" style="background-image: url('https://images.pexels.com/photos/1105766/pexels-photo-1105766.jpeg')">
+                        <div class="news-overlay"></div>
+                        <div class="news-category">Важное</div>
+                        <div class="news-bookmark">⭐</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">15 января 2025</span>
+                            <span class="news-views">👁 1,234</span>
+                            <span class="news-comments">💬 23</span>
+                        </div>
+                        <h3 class="news-title">Открытие нового культурного центра</h3>
+                        <p class="news-excerpt">В центре села Сакмара состоялось торжественное открытие современного культурного центра с концертным залом на 500 мест...</p>
+                        <div class="news-tags">
+                            <span class="tag">Культура</span>
+                            <span class="tag">Инфраструктура</span>
+                            <span class="tag">Открытие</span>
+                        </div>
+                        <div class="news-actions">
+                            <button class="action-btn like">♡<span>45</span></button>
+                            <button class="action-btn share">✉</button>
+                            <button class="action-btn save">☆</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="economy">
+                    <div class="news-image" style="background-image: url('https://images.pexels.com/photos/416978/pexels-photo-416978.jpeg')">
+                        <div class="news-overlay"></div>
+                        <div class="news-category">Экономика</div>
+                        <div class="news-bookmark">⭐</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">12 января 2025</span>
+                            <span class="news-views">👁 856</span>
+                            <span class="news-comments">💬 15</span>
+                        </div>
+                        <h3 class="news-title">200 новых рабочих мест в районе</h3>
+                        <p class="news-excerpt">Местные предприятия объявили о создании новых рабочих мест в различных сферах экономики района...</p>
+                        <div class="news-tags">
+                            <span class="tag">Работа</span>
+                            <span class="tag">Экономика</span>
+                        </div>
+                        <div class="news-actions">
+                            <button class="action-btn like">♡<span>32</span></button>
+                            <button class="action-btn share">✉</button>
+                            <button class="action-btn save">☆</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="infrastructure">
+                    <div class="news-image" style="background-image: url('https://images.pexels.com/photos/268533/pexels-photo-268533.jpeg')">
+                        <div class="news-overlay"></div>
+                        <div class="news-category">Инфраструктура</div>
+                        <div class="news-bookmark">⭐</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">10 января 2025</span>
+                            <span class="news-views">👁 642</span>
+                            <span class="news-comments">💬 8</span>
+                        </div>
+                        <h3 class="news-title">Ремонт дорожной сети</h3>
+                        <p class="news-excerpt">Началась реконструкция основных транспортных артерий района с применением современных технологий...</p>
+                        <div class="news-tags">
+                            <span class="tag">Дороги</span>
+                            <span class="tag">Ремонт</span>
+                        </div>
+                        <div class="news-actions">
+                            <button class="action-btn like">♡<span>28</span></button>
+                            <button class="action-btn share">✉</button>
+                            <button class="action-btn save">☆</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="news-card" data-category="education">
+                    <div class="news-image" style="background-image: url('https://images.pexels.com/photos/159711/books-bookstore-book-reading-159711.jpeg')">
+                        <div class="news-overlay"></div>
+                        <div class="news-category">Образование</div>
+                        <div class="news-bookmark">⭐</div>
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">8 января 2025</span>
+                            <span class="news-views">👁 523</span>
+                            <span class="news-comments">💬 12</span>
+                        </div>
+                        <h3 class="news-title">Модернизация школ района</h3>
+                        <p class="news-excerpt">Программа цифровизации образования охватила все школы района, установлено современное оборудование...</p>
+                        <div class="news-tags">
+                            <span class="tag">Школы</span>
+                            <span class="tag">Технологии</span>
+                        </div>
+                        <div class="news-actions">
+                            <button class="action-btn like">♡<span>41</span></button>
+                            <button class="action-btn share">✉</button>
+                            <button class="action-btn save">☆</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="load-more-container">
+                <button class="btn btn-outline load-more-btn" id="loadMoreBtn">
+                    <span>Загрузить еще</span>
+                    <div class="btn-loader"></div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">🏛️</div>
+                        <div class="logo-text">
+                            <h4>Администрация Сакмарского района</h4>
+                            <span>Официальный сайт</span>
+                        </div>
+                    </div>
+                    <p>Работаем для развития района и благополучия каждого жителя</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" data-platform="telegram">📱</a>
+                        <a href="#" class="social-link" data-platform="vk">🔵</a>
+                        <a href="#" class="social-link" data-platform="ok">🟠</a>
+                        <a href="#" class="social-link" data-platform="youtube">📺</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Навигация</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="news.html">Новости</a></li>
+                        <li><a href="about.html">О районе</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><a href="appeal.html">Обращения</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Услуги</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Госуслуги</a></li>
+                        <li><a href="#">Документооборот</a></li>
+                        <li><a href="#">Налоги и сборы</a></li>
+                        <li><a href="#">Социальная поддержка</a></li>
+                        <li><a href="#">Лицензирование</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>с. Сакмара, ул. Советская, 45</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span>+7 (35130) 2-14-56</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉</span>
+                            <span>info@sakm-adm.ru</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 Администрация Сакмарского района. Все права защищены.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Политика конфиденциальности</a>
+                        <a href="#">Карта сайта</a>
+                        <a href="#">Версия для слабовидящих</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-container">
+        <button class="fab-main" id="fabMain">
+            <span class="fab-icon">💬</span>
+        </button>
+        <div class="fab-menu">
+            <a href="appeal.html" class="fab-item" data-tooltip="Подать обращение">
+                <span class="fab-icon">📝</span>
+            </a>
+            <a href="contacts.html" class="fab-item" data-tooltip="Контакты">
+                <span class="fab-icon">📞</span>
+            </a>
+            <a href="#" class="fab-item" data-tooltip="Онлайн-чат">
+                <span class="fab-icon">💬</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
